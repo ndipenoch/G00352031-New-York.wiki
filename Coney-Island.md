@@ -1,0 +1,1 @@
+![Coney Island](http://i68.tinypic.com/116nlsp.jpg)
