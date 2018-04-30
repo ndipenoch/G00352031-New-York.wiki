@@ -1,1 +1,1 @@
-Feedback page where "mark" was saved and stored in the storage.
+Home page "mark" is storage save from feedback page.
