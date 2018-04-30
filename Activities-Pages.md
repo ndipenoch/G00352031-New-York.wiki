@@ -1,0 +1,1 @@
+![ActivitiesPage](http://i68.tinypic.com/14ty9et.jpg)
