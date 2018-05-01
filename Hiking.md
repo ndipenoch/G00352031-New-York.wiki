@@ -1,1 +1,0 @@
-![Hiking](http://i65.tinypic.com/2co60w6.jpg)
