@@ -1,1 +1,0 @@
-![Helicopter](http://i63.tinypic.com/alnex2.jpg)
