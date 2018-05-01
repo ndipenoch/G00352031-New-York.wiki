@@ -1,1 +1,0 @@
-![Radio City Hall](http://i63.tinypic.com/313599d.jpg)
