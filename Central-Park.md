@@ -1,1 +1,0 @@
-![Central Park](http://i64.tinypic.com/66d9pt.jpg)
