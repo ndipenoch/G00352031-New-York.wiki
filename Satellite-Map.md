@@ -1,1 +1,0 @@
-![Satellite Map](http://i63.tinypic.com/npgo00.jpg)
