@@ -1,1 +1,0 @@
-![Wall Street](http://i65.tinypic.com/24pmfds.jpg)
