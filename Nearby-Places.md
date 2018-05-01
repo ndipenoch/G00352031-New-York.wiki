@@ -1,1 +1,0 @@
-![maps](http://i66.tinypic.com/52yhwi.jpg)
