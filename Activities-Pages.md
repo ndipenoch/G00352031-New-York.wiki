@@ -1,1 +1,0 @@
-![ActivitiesPage](http://i68.tinypic.com/verte.jpg)
