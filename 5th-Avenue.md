@@ -1,1 +1,0 @@
-![5th Avenue](http://i68.tinypic.com/2rclock.jpg)
