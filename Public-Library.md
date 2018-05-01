@@ -1,1 +1,0 @@
-![Library](http://i64.tinypic.com/f6xz4.jpg)
