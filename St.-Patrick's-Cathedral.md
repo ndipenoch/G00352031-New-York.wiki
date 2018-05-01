@@ -1,1 +1,0 @@
-![St. Patrick Cathedral](http://i68.tinypic.com/256cp4o.jpg)
