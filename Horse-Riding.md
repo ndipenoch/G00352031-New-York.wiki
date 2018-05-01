@@ -1,1 +1,0 @@
-![Horse Riding](http://i65.tinypic.com/r1idtk.jpg)
