@@ -1,1 +1,0 @@
-![Ferry](http://i63.tinypic.com/2cfclmt.jpg)
